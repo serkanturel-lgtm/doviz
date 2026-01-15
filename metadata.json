@@ -1,0 +1,5 @@
+{
+  "name": "Döviz Çevirici",
+  "description": "Professional multi-currency calculation tool with a secure admin dashboard for managing manual exchange rates. Ideal for static hosting via FTP.",
+  "requestFramePermissions": []
+}
